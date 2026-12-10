@@ -269,7 +269,7 @@ export const ShareAlbumDialog: React.FC<ShareAlbumDialogProps> = ({
     }
     createShareMutation.mutate({
       albumId: album.id,
-      ...(withPassword && { password: password.trim() }),
+      ...(withPassword && { password }),
     });
   };
 
